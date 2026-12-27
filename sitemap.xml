@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.sitemaps.org/schemas/sitemap-image/1.1"
+        xmlns:news="http://www.sitemaps.org/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://work.goodstuffdesigns.co.za/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://work.goodstuffdesigns.co.za/og.jpg</image:loc>
+      <image:title>Goodstuff-Work — Your AI coding workspace</image:title>
+      <image:caption>Goodstuff-Work V1 for Windows and Android</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://work.goodstuffdesigns.co.za/screenshots/01-new-session.webp</image:loc>
+      <image:title>Goodstuff-Work new session screen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://work.goodstuffdesigns.co.za/screenshots/02-chat.webp</image:loc>
+      <image:title>Review agent activity in Goodstuff-Work</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://work.goodstuffdesigns.co.za/screenshots/03-mobile-artifact.webp</image:loc>
+      <image:title>Preview mobile layouts beside a chat</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://work.goodstuffdesigns.co.za/screenshots/04-custom-theme.webp</image:loc>
+      <image:title>Create a custom theme</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://work.goodstuffdesigns.co.za/screenshots/05-desktop-artifact.webp</image:loc>
+      <image:title>Inspect a desktop preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://work.goodstuffdesigns.co.za/screenshots/06-daylight.webp</image:loc>
+      <image:title>Goodstuff-Work in the Daylight theme</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,1366 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- ================= PRIMARY SEO ================= -->
+    <title>Goodstuff-Work — AI Coding Workspace for Windows &amp; Android | Download V1</title>
+    <meta
+      name="description"
+      content="Goodstuff-Work is a local-first AI coding workspace: chat with Codex, Claude Code, Gemini CLI, OpenCode and Pi beside a Monaco editor, real terminals, live previews and Git review. Download V1 for Windows (EXE) or Android (APK)."
+    />
+    <meta name="keywords" content="Goodstuff-Work, AI coding workspace, AI coding agent, Codex, Claude Code, Gemini CLI, OpenCode, Pi agent, Monaco editor, local-first IDE, Windows coding agent, Android AI chat app, Goodstuff Designs" />
+    <meta name="author" content="Goodstuff Designs" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="google" content="nositelinkssearchbox" />
+    <meta name="rating" content="general" />
+    <meta name="distribution" content="global" />
+    <meta name="geo.region" content="ZA" />
+    <meta name="geo.placename" content="South Africa" />
+    <meta name="language" content="en" />
+    <link rel="canonical" href="https://work.goodstuffdesigns.co.za/" />
+    <link rel="shortlink" href="https://work.goodstuffdesigns.co.za/" />
+
+    <!-- theme & icons -->
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#080808" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-48.png" sizes="48x48" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="mask-icon" href="/favicon.svg" color="#65dfae" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- sitemap -->
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- AI-agent discovery: llms.txt (Markdown brief), full page text, JSON manifest -->
+    <link rel="alternate" type="text/plain" title="LLM context (llms.txt)" href="/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="Full page content for LLMs" href="/llms-full.txt" />
+    <link rel="alternate" type="application/json" title="Agent manifest (agents.json)" href="/agents.json" />
+    <link rel="llms-txt" href="/llms.txt" />
+    <meta name="llms-txt" content="/llms.txt" />
+    <meta name="agents-json" content="/agents.json" />
+
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js')
+    </script>
+
+    <!-- ================= OPEN GRAPH ================= -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Goodstuff Designs" />
+    <meta property="og:locale" content="en_ZA" />
+    <meta property="og:url" content="https://work.goodstuffdesigns.co.za/" />
+    <meta property="og:title" content="Goodstuff-Work — Your AI coding workspace" />
+    <meta
+      property="og:description"
+      content="One powerful workspace for AI agents, code, terminals and projects. Local-first, built for developers who want full control. Download V1 for Windows and Android."
+    />
+    <meta property="og:image" content="https://work.goodstuffdesigns.co.za/og.jpg" />
+    <meta property="og:image:secure_url" content="https://work.goodstuffdesigns.co.za/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Goodstuff-Work — Your AI coding workspace. Download V1 for Windows and Android." />
+    <meta property="og:see_also" content="https://goodstuffdesigns.co.za/" />
+
+    <!-- ================= TWITTER / X ================= -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Goodstuff-Work — Your AI coding workspace" />
+    <meta
+      name="twitter:description"
+      content="One powerful workspace for AI agents, code, terminals and projects. Built for developers who want full control. Download V1 for Windows and Android."
+    />
+    <meta name="twitter:image" content="https://work.goodstuffdesigns.co.za/og.jpg" />
+    <meta name="twitter:image:alt" content="Goodstuff-Work — Your AI coding workspace." />
+    <meta name="twitter:site" content="@goodstuffdesigns" />
+    <meta name="twitter:creator" content="@goodstuffdesigns" />
+
+    <!-- ================= STRUCTURED DATA ================= -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://goodstuffdesigns.co.za/#organization",
+            "name": "Goodstuff Designs",
+            "url": "https://goodstuffdesigns.co.za/",
+            "logo": "https://work.goodstuffdesigns.co.za/icon-192.png",
+            "sameAs": ["https://goodstuffdesigns.co.za/"],
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "ZA"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://work.goodstuffdesigns.co.za/#website",
+            "url": "https://work.goodstuffdesigns.co.za/",
+            "name": "Goodstuff-Work",
+            "description": "Local-first AI coding workspace for Windows and Android.",
+            "publisher": { "@id": "https://goodstuffdesigns.co.za/#organization" },
+            "inLanguage": "en-ZA"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://work.goodstuffdesigns.co.za/#app",
+            "name": "Goodstuff-Work",
+            "softwareVersion": "0.4.0",
+            "releaseNotes": "Goodstuff-Work V1 — initial public release for Windows and Android.",
+            "operatingSystem": "Windows, Android",
+            "applicationCategory": "DeveloperApplication",
+            "applicationSubCategory": "AI coding workspace",
+            "description": "Local-first AI coding workspace: AI agents (Codex, Claude Code, Gemini CLI, OpenCode, Pi), Monaco code editor, interactive terminals, live previews and Git review in one window.",
+            "url": "https://work.goodstuffdesigns.co.za/",
+            "downloadUrl": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe",
+            "installUrl": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe",
+            "fileSize": "197628249",
+            "fileFormat": "application/vnd.microsoft.portable-executable",
+            "programmingModel": "local-first",
+            "author": { "@id": "https://goodstuffdesigns.co.za/#organization" },
+            "publisher": { "@id": "https://goodstuffdesigns.co.za/#organization" },
+            "featureList": [
+              "AI agent integration: Codex, Claude Code, Gemini CLI, OpenCode and Pi",
+              "Integrated Monaco code editor with Git diff review",
+              "Built-in interactive terminal (node-pty, xterm.js)",
+              "Project workspaces with sessions and conversations",
+              "Live previews for artifacts, documents and websites",
+              "Custom appearance: Midnight, Daylight and personalized themes"
+            ],
+            "screenshot": [
+              "https://work.goodstuffdesigns.co.za/screenshots/01-new-session.webp",
+              "https://work.goodstuffdesigns.co.za/screenshots/02-chat.webp",
+              "https://work.goodstuffdesigns.co.za/screenshots/03-mobile-artifact.webp",
+              "https://work.goodstuffdesigns.co.za/screenshots/04-custom-theme.webp",
+              "https://work.goodstuffdesigns.co.za/screenshots/06-daylight.webp"
+            ],
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Goodstuff-Work for Windows (EXE installer)",
+                "price": "0",
+                "priceCurrency": "ZAR",
+                "availability": "https://schema.org/InStock",
+                "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe"
+              },
+              {
+                "@type": "Offer",
+                "name": "Goodstuff-Work for Android (APK package)",
+                "price": "0",
+                "priceCurrency": "ZAR",
+                "availability": "https://schema.org/InStock",
+                "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Goodstuff Designs", "item": "https://goodstuffdesigns.co.za/" },
+              { "@type": "ListItem", "position": 2, "name": "Goodstuff-Work", "item": "https://work.goodstuffdesigns.co.za/" }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Goodstuff-Work?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Goodstuff-Work is a local-first workspace for AI coding agents. It brings conversations, a Monaco code editor, interactive terminals, live previews and Git review together around your own projects on your own machine. Workspace data stays on your device." }
+              },
+              {
+                "@type": "Question",
+                "name": "Which AI agents can I use?",
+                "acceptedAnswer": { "@type": "Answer", "text": "The desktop app detects installed agent CLIs on your PATH — Codex, Claude Code, Gemini CLI, OpenCode and Pi — and lets you switch between them in the composer. Agent CLIs are installed and signed in separately, and behavior can vary with their versions." }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Goodstuff-Work work on Windows?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. V1 ships as a 64-bit Windows desktop application with an EXE installer. The app includes the local workspace server and the Pi agent runtime. Git, and any external agent CLIs you want to use, install separately." }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I install the Android APK?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Download the APK on your Android device and open it, allowing installs from that source when prompted. The Android app requires Android 8.0 or newer with an up-to-date Android System WebView. It runs standalone chat through the Pi agent core — desktop project tools and local agent CLIs are not available on Android." }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need an AI provider account?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Configure a provider and at least one model in Settings → Providers before chatting. On Windows, credentials are stored in your operating system's encrypted storage; on Android you can enable passphrase-protected encrypted storage to retain them on the device." }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I customize the appearance?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Goodstuff-Work ships with Midnight and Daylight themes, and you can create your own — set accent, background and text colors, pick a font and adjust the type size in Settings → Appearance." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/cinema.css" />
+    <script type="module" src="/assets/js/main.js"></script>
+  </head>
+  <body>
+    <!--
+      Agent/LLM notes: structured brief at /llms.txt, full page text at /llms-full.txt,
+      JSON manifest at /agents.json, structured data in <script type="application/ld+json">.
+      All facts on this page are verified against the product documentation.
+    -->
+    <canvas class="matrix-trail" aria-hidden="true"></canvas>
+
+    <!-- ============ shared SVG symbols ============ -->
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="gGlow" x="-40%" y="-40%" width="180%" height="180%">
+          <feGaussianBlur stdDeviation="2.4"></feGaussianBlur>
+        </filter>
+
+        <g id="g-mark" transform="translate(10)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <g stroke="#65dfae" stroke-width="2.6" opacity="0.45" filter="url(#gGlow)">
+            <path d="M42 12C22 12 8 26 8 46s14 34 34 34c16 0 28-10 32-24H58c-3 8-9 12-16 12-12 0-20-8-20-22s8-22 20-22c8 0 14 4 16 12h16c-4-14-16-24-32-24"></path>
+            <rect x="48" y="40" width="28" height="12" rx="3"></rect>
+          </g>
+          <g stroke="#65dfae" stroke-width="1.5">
+            <path d="M42 12C22 12 8 26 8 46s14 34 34 34c16 0 28-10 32-24H58c-3 8-9 12-16 12-12 0-20-8-20-22s8-22 20-22c8 0 14 4 16 12h16c-4-14-16-24-32-24"></path>
+            <rect x="48" y="40" width="28" height="12" rx="3"></rect>
+          </g>
+        </g>
+
+        <g id="g-hero" transform="translate(10)" fill="none" stroke="#65dfae" stroke-linejoin="round" stroke-linecap="round">
+          <g stroke-width="4" opacity="0.22">
+            <path d="M42 12C22 12 8 26 8 46s14 34 34 34c16 0 28-10 32-24H58c-3 8-9 12-16 12-12 0-20-8-20-22s8-22 20-22c8 0 14 4 16 12h16c-4-14-16-24-32-24"></path>
+            <rect x="48" y="40" width="28" height="12" rx="3"></rect>
+          </g>
+          <g stroke-width="1.7" opacity="0.55">
+            <path d="M42 12C22 12 8 26 8 46s14 34 34 34c16 0 28-10 32-24H58c-3 8-9 12-16 12-12 0-20-8-20-22s8-22 20-22c8 0 14 4 16 12h16c-4-14-16-24-32-24"></path>
+            <rect x="48" y="40" width="28" height="12" rx="3"></rect>
+          </g>
+          <g stroke-width="0.7" opacity="0.9">
+            <path d="M42 12C22 12 8 26 8 46s14 34 34 34c16 0 28-10 32-24H58c-3 8-9 12-16 12-12 0-20-8-20-22s8-22 20-22c8 0 14 4 16 12h16c-4-14-16-24-32-24"></path>
+            <rect x="48" y="40" width="28" height="12" rx="3"></rect>
+          </g>
+        </g>
+
+        <symbol id="i-windows" viewBox="0 0 24 24">
+          <g fill="currentColor">
+            <path d="M3 4.9 10.6 3.8v7.4H3V4.9ZM12 3.6 21 2.3v8.9h-9V3.6ZM3 12.8h7.6v7.4L3 19.1v-6.3ZM12 12.8h9v8.9l-9-1.3v-7.6Z"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-android" viewBox="0 0 24 24">
+          <g fill="currentColor">
+            <path d="M5 17.5a7 7 0 0 1 14 0v.5H5v-.5Z"></path>
+            <path d="m4.6 8.2 1.7 2.5.8-.5-1.6-2.6a.55.55 0 0 0-.95.55ZM19.4 8.2l-1.7 2.5-.8-.5 1.6-2.6a.55.55 0 0 1 .95.55Z"></path>
+            <circle cx="9.4" cy="15" r="0.9" fill="#080808"></circle>
+            <circle cx="14.6" cy="15" r="0.9" fill="#080808"></circle>
+          </g>
+        </symbol>
+
+        <symbol id="i-terminal" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m4 17 6-5-6-5"></path>
+            <path d="M12 19h8"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-code" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m8 7-5 5 5 5"></path>
+            <path d="m16 7 5 5-5 5"></path>
+            <path d="M13.5 4.5 10.5 19.5"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-folder" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 6a2 2 0 0 1 2-2h3.6a2 2 0 0 1 1.6.8l1 1.4a1 1 0 0 0 .8.4H18a2 2 0 0 1 2 2v8.6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-message" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.3A8 8 0 1 1 20 12Z"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-browser" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+            <path d="M3 9h18"></path>
+            <path d="M6 7h.01M8.5 7h.01M11 7h.01"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-git" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="7" cy="18" r="2.4"></circle>
+            <circle cx="7" cy="6" r="2.4"></circle>
+            <circle cx="17" cy="8" r="2.4"></circle>
+            <path d="M17 10.4a6.5 6.5 0 0 1-6.5 6.5h-1"></path>
+            <path d="M7 8.4v7.2"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-monitor" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="12" rx="2"></rect>
+            <path d="M9 20h6M12 17v3"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-smartphone" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="7.5" y="3.5" width="9" height="17" rx="2.2"></rect>
+            <path d="M11 17.8h2"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-package" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 3 8 4v10l-8 4-8-4V7l8-4Z"></path>
+            <path d="m4.2 7.3 7.8 3.9 7.8-3.9"></path>
+            <path d="M12 11.2V21"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-tag" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 11V5a2 2 0 0 1 2-2h6l9.3 9.3a1.7 1.7 0 0 1 0 2.4l-5.6 5.6a1.7 1.7 0 0 1-2.4 0L3 11Z"></path>
+            <path d="M7.5 7.5h.01"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m4.5 12.5 5 5 10-11"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-chevron" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-arrow-left" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 12H4"></path>
+            <path d="m11 5-7 7 7 7"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-arrow-right" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12h16"></path>
+            <path d="m13 5 7 7-7 7"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-expand" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 3h6v6"></path>
+            <path d="M9 21H3v-6"></path>
+            <path d="M21 3l-7 7"></path>
+            <path d="M3 21l7-7"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-close" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 5l14 14M19 5 5 19"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6l-7-3Z"></path>
+            <path d="m9.2 11.8 2 2 3.6-4"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-external" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17 17 7"></path>
+            <path d="M9 7h8v8"></path>
+          </g>
+        </symbol>
+
+        <symbol id="i-tablet" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="5" y="4" width="14" height="16" rx="2"></rect>
+            <path d="M11 17h2"></path>
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ============ navigation ============ -->
+    <header class="nav" id="top">
+      <div class="nav__inner">
+        <a class="nav__brand" href="#" aria-label="Goodstuff-Work home">
+          <img class="nav__logo" src="/glowing-logo.svg" alt="" width="28" height="28" decoding="async" />
+          <span class="nav__wordmark">Goodstuff<span class="nav__wordmark-dim">-Work</span></span>
+        </a>
+
+        <nav class="nav__links" aria-label="Primary">
+          <a class="nav__link" href="#features" data-spy="features">Features</a>
+          <a class="nav__link" href="#workspace" data-spy="workspace">Workspace</a>
+          <a class="nav__link" href="#platforms" data-spy="platforms">Platforms</a>
+          <a class="nav__link" href="#faq" data-spy="faq">FAQ</a>
+        </nav>
+
+        <div class="nav__actions">
+          <a class="btn btn--primary btn--sm nav__cta" href="/install/v1/Goodstuff-Work%20Setup%200.4.0.exe" download="Goodstuff-Work Setup 0.4.0.exe" data-download="windows" data-filename="Goodstuff-Work Setup 0.4.0.exe" data-size="197628249" data-version="0.4.0">
+            <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-windows"></use></svg>
+            Download
+          </a>
+          <button
+            type="button"
+            class="nav__toggle"
+            aria-expanded="false"
+            aria-controls="nav-mobile"
+            aria-label="Open menu"
+            data-menu-toggle
+          >
+            <span class="nav__toggle-bar"></span>
+            <span class="nav__toggle-bar"></span>
+          </button>
+        </div>
+      </div>
+
+      <div id="nav-mobile" class="nav__mobile" hidden>
+        <a class="nav__mobile-link" href="#features" data-menu-link>Features</a>
+        <a class="nav__mobile-link" href="#workspace" data-menu-link>Workspace</a>
+        <a class="nav__mobile-link" href="#platforms" data-menu-link>Platforms</a>
+        <a class="nav__mobile-link" href="#faq" data-menu-link>FAQ</a>
+        <a class="btn btn--primary nav__mobile-cta" href="/install/v1/Goodstuff-Work%20Setup%200.4.0.exe" download="Goodstuff-Work Setup 0.4.0.exe" data-menu-link data-download="windows" data-filename="Goodstuff-Work Setup 0.4.0.exe" data-size="197628249" data-version="0.4.0">
+          <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-windows"></use></svg>
+          Download for Windows
+        </a>
+        <a class="btn btn--ghost nav__mobile-cta" href="/install/v1/Goodstuff-Work%20Android%200.4.0.apk" download="Goodstuff-Work Android 0.4.0.apk" data-menu-link data-download="android" data-filename="Goodstuff-Work Android 0.4.0.apk" data-size="541815" data-version="0.4.0">
+          Download APK
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ hero ============ -->
+      <section class="hero" aria-labelledby="hero-title" data-section="intro">
+        <div class="hero__grid-bg" aria-hidden="true"></div>
+        <div class="hero__aurora" aria-hidden="true">
+          <span class="aurora aurora--a"></span>
+          <span class="aurora aurora--b"></span>
+          <span class="aurora aurora--c"></span>
+        </div>
+
+        <div class="container hero__layout">
+          <div class="hero__copy">
+            <p class="hero__badge">
+              <span class="hero__badge-dot" aria-hidden="true"></span>
+              Goodstuff-Work V1
+              <span class="hero__badge-sep" aria-hidden="true"></span>
+              <span class="hero__badge-sub">Now available</span>
+            </p>
+            <h1 class="hero__title" id="hero-title" data-split>
+              Your AI coding workspace<span class="accent">.</span>
+            </h1>
+            <p class="hero__lede">
+              One powerful workspace for AI agents, code, terminals and projects. Built for
+              developers who want full control.
+            </p>
+            <div class="hero__actions">
+              <div class="dl-buttons dl-buttons--lg dl-buttons--left">
+                <a class="btn btn--primary btn--lg" href="/install/v1/Goodstuff-Work%20Setup%200.4.0.exe" download="Goodstuff-Work Setup 0.4.0.exe" data-magnetic data-download="windows" data-filename="Goodstuff-Work Setup 0.4.0.exe" data-size="197628249" data-version="0.4.0">
+                  <svg class="icon" width="19" height="19" aria-hidden="true"><use href="#i-windows"></use></svg>
+                  <span>Download for Windows</span>
+                  <svg class="icon btn__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </a>
+                <a class="btn btn--ghost btn--lg" href="/install/v1/Goodstuff-Work%20Android%200.4.0.apk" download="Goodstuff-Work Android 0.4.0.apk" data-magnetic data-download="android" data-filename="Goodstuff-Work Android 0.4.0.apk" data-size="541815" data-version="0.4.0">
+                  <svg class="icon" width="19" height="19" aria-hidden="true"><use href="#i-android"></use></svg>
+                  Download APK
+                </a>
+              </div>
+            </div>
+            <p class="hero__note">
+              <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-shield"></use></svg>
+              Available for 64-bit Windows and Android 8.0 or newer. Local-first — your workspace
+              stays on your machine.
+            </p>
+
+            <dl class="hero__stats" data-stagger>
+              <div class="stat">
+                <dt>Agents</dt>
+                <dd><span data-count="5">0</span></dd>
+              </div>
+              <div class="stat">
+                <dt>Editors · Terminal · Preview</dt>
+                <dd><span data-count="1">0</span> window</dd>
+              </div>
+              <div class="stat">
+                <dt>Installer</dt>
+                <dd><span data-count="188">0</span> MB</dd>
+              </div>
+              <div class="stat">
+                <dt>Platforms</dt>
+                <dd>Windows · Android</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="orb">
+              <div class="orb__ring orb__ring--1"></div>
+              <div class="orb__ring orb__ring--2"></div>
+              <div class="orb__ring orb__ring--3"></div>
+              <div class="orb__satellite orb__satellite--a"><i></i></div>
+              <div class="orb__satellite orb__satellite--b"><i></i></div>
+              <div class="orb__core">
+                <img src="/glowing-logo.svg" alt="" class="orb__logo" data-draw />
+              </div>
+              <div class="orb__glow"></div>
+            </div>
+            <div class="hero__chip hero__chip--1"><svg class="icon" width="14" height="14"><use href="#i-terminal"></use></svg>Terminal</div>
+            <div class="hero__chip hero__chip--2"><svg class="icon" width="14" height="14"><use href="#i-code"></use></svg>Monaco</div>
+            <div class="hero__chip hero__chip--3"><svg class="icon" width="14" height="14"><use href="#i-browser"></use></svg>Preview</div>
+            <div class="hero__chip hero__chip--4"><svg class="icon" width="14" height="14"><use href="#i-git"></use></svg>Git review</div>
+          </div>
+        </div>
+
+        <div class="hero__marquee" aria-hidden="true">
+          <div class="marquee__track">
+            <span>Codex</span><i></i><span>Claude Code</span><i></i><span>Gemini CLI</span><i></i><span>OpenCode</span><i></i><span>Pi</span><i></i><span>Monaco</span><i></i><span>xterm.js</span><i></i><span>Live previews</span><i></i>
+            <span>Codex</span><i></i><span>Claude Code</span><i></i><span>Gemini CLI</span><i></i><span>OpenCode</span><i></i><span>Pi</span><i></i><span>Monaco</span><i></i><span>xterm.js</span><i></i><span>Live previews</span><i></i>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ app showcase ============ -->
+      <section class="showcase" aria-labelledby="showcase-title" data-section="showcase">
+        <div class="container">
+          <div class="section-head showcase__head" data-reveal>
+            <div class="showcase__head-text">
+              <p class="eyebrow">App tour</p>
+              <h2 id="showcase-title">Inside the workspace</h2>
+              <p class="section-sub">
+                Real screens from the V1 desktop app. Switch views, or click any screenshot to
+                enlarge it.
+              </p>
+            </div>
+            <div class="showcase__arrows">
+              <button type="button" class="icon-btn" data-gallery-prev aria-label="Previous screenshot">
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+              </button>
+              <button type="button" class="icon-btn" data-gallery-next aria-label="Next screenshot">
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase__wide">
+          <div class="showcase__stage" data-reveal>
+            <div class="window window--cinema" data-tilt>
+              <div class="window__bar" aria-hidden="true">
+                <span class="window__dots"><span></span><span></span><span></span></span>
+                <span class="window__title">Goodstuff-Work — V1</span>
+                <span class="window__bar-right"><svg class="icon" width="13" height="13"><use href="#i-browser"></use></svg></span>
+              </div>
+              <div class="window__body" data-gallery-body>
+                <img
+                  class="window__img is-active"
+                  src="/screenshots/01-new-session.webp"
+                  alt="Goodstuff-Work new session screen with quick actions and composer"
+                  data-caption="Start a session"
+                  decoding="async"
+                />
+                <img
+                  class="window__img"
+                  src="/screenshots/02-chat.webp"
+                  alt="A chat showing a collapsed activity group and a response"
+                  data-caption="Review agent activity"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <img
+                  class="window__img"
+                  src="/screenshots/03-mobile-artifact.webp"
+                  alt="A website artifact in the mobile viewport beside a chat"
+                  data-caption="Preview mobile layouts"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <img
+                  class="window__img"
+                  src="/screenshots/04-custom-theme.webp"
+                  alt="Appearance settings with Ocean colors and font size controls"
+                  data-caption="Create a custom theme"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <img
+                  class="window__img"
+                  src="/screenshots/05-desktop-artifact.webp"
+                  alt="A fullscreen desktop website artifact preview"
+                  data-caption="Inspect a desktop preview"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <img
+                  class="window__img"
+                  src="/screenshots/06-daylight.webp"
+                  alt="The Goodstuff-Work workspace in the Daylight theme"
+                  data-caption="Switch appearance"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+
+                <button type="button" class="window__nav window__nav--prev" data-gallery-prev aria-label="Previous screenshot">
+                  <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+                </button>
+                <button type="button" class="window__nav window__nav--next" data-gallery-next aria-label="Next screenshot">
+                  <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </button>
+
+                <button type="button" class="window__zoom" data-gallery-zoom aria-label="Enlarge screenshot: Start a session">
+                  <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-expand"></use></svg>
+                  Enlarge
+                </button>
+              </div>
+            </div>
+
+            <!-- mobile slide controls -->
+            <div class="showcase__pagenav">
+              <p class="showcase__cap">
+                <span class="showcase__cap-num" data-gallery-num>01 / 06</span>
+                <span data-gallery-cap>Start a session</span>
+              </p>
+              <div class="showcase__dots" data-gallery-dots></div>
+            </div>
+
+            <!-- desktop tab strip -->
+            <div class="showcase__tabs" role="tablist" aria-label="Screenshots" data-gallery-tabs>
+              <button type="button" role="tab" class="showcase__tab is-active" aria-selected="true" tabindex="0" data-caption="Start a session">
+                <span class="showcase__tab-num" aria-hidden="true">01</span>Start a session
+              </button>
+              <button type="button" role="tab" class="showcase__tab" aria-selected="false" tabindex="-1" data-caption="Review agent activity">
+                <span class="showcase__tab-num" aria-hidden="true">02</span>Review agent activity
+              </button>
+              <button type="button" role="tab" class="showcase__tab" aria-selected="false" tabindex="-1" data-caption="Preview mobile layouts">
+                <span class="showcase__tab-num" aria-hidden="true">03</span>Preview mobile layouts
+              </button>
+              <button type="button" role="tab" class="showcase__tab" aria-selected="false" tabindex="-1" data-caption="Create a custom theme">
+                <span class="showcase__tab-num" aria-hidden="true">04</span>Create a custom theme
+              </button>
+              <button type="button" role="tab" class="showcase__tab" aria-selected="false" tabindex="-1" data-caption="Inspect a desktop preview">
+                <span class="showcase__tab-num" aria-hidden="true">05</span>Inspect a desktop preview
+              </button>
+              <button type="button" role="tab" class="showcase__tab" aria-selected="false" tabindex="-1" data-caption="Switch appearance">
+                <span class="showcase__tab-num" aria-hidden="true">06</span>Switch appearance
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="capability-band" data-reveal>
+            <div class="capability">
+              <span class="capability__num">05</span>
+              <span class="capability__label">AI agents detected on PATH</span>
+            </div>
+            <div class="capability">
+              <span class="capability__num">1</span>
+              <span class="capability__label">Monaco editor with Git diff review</span>
+            </div>
+            <div class="capability">
+              <span class="capability__num">∞</span>
+              <span class="capability__label">Real terminals that keep running</span>
+            </div>
+            <div class="capability">
+              <span class="capability__num">3</span>
+              <span class="capability__label">Preview viewports — desktop, tablet, mobile</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- lightbox -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot" hidden>
+          <div class="lightbox__inner">
+            <figure class="lightbox__figure">
+              <img id="lb-img" src="/screenshots/01-new-session.webp" alt="" />
+              <figcaption class="lightbox__caption">
+                <span class="lightbox__num" id="lb-num">01 / 06</span>
+                <span id="lb-cap">Start a session</span>
+              </figcaption>
+            </figure>
+            <div class="lightbox__controls">
+              <button type="button" class="icon-btn" id="lb-prev" aria-label="Previous screenshot">
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+              </button>
+              <button type="button" class="icon-btn" id="lb-close" aria-label="Close enlarged screenshot">
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-close"></use></svg>
+              </button>
+              <button type="button" class="icon-btn" id="lb-next" aria-label="Next screenshot">
+                <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ features ============ -->
+      <section class="features" id="features" aria-labelledby="features-title" data-section="features">
+        <div class="container">
+          <div class="features__layout">
+            <aside class="features__rail" data-reveal>
+              <p class="eyebrow">Features</p>
+              <h2 id="features-title">Everything a coding session needs</h2>
+              <p class="section-sub">
+                Six tools that usually live in six windows. Goodstuff-Work keeps them a
+                keystroke apart.
+              </p>
+              <ol class="features__toc" aria-label="Feature index">
+                <li><a href="#f-agents" data-toc>01 · AI agents</a></li>
+                <li><a href="#f-terminal" data-toc>02 · Terminal</a></li>
+                <li><a href="#f-editor" data-toc>03 · Code editor</a></li>
+                <li><a href="#f-workspaces" data-toc>04 · Workspaces</a></li>
+                <li><a href="#f-appearance" data-toc>05 · Appearance</a></li>
+                <li><a href="#f-previews" data-toc>06 · Live previews</a></li>
+              </ol>
+            </aside>
+
+            <div class="features__stack">
+              <article class="feature-card feature-card--spot" id="f-agents" data-reveal>
+                <div class="feature__chips" role="group" aria-label="Choose an agent">
+                  <button type="button" class="feature__chip" data-agent="Codex" data-status="CLI adapter · plan + build modes" aria-pressed="false">Codex</button>
+                  <button type="button" class="feature__chip" data-agent="Claude Code" data-status="CLI adapter · plan permission mode" aria-pressed="false">Claude Code</button>
+                  <button type="button" class="feature__chip" data-agent="Gemini CLI" data-status="CLI adapter · plan approval mode" aria-pressed="false">Gemini CLI</button>
+                  <button type="button" class="feature__chip" data-agent="OpenCode" data-status="CLI adapter · plan agent" aria-pressed="false">OpenCode</button>
+                  <button type="button" class="feature__chip is-live" data-agent="Pi" data-status="Built into the runtime · auto-edit + plan" aria-pressed="true">Pi</button>
+                </div>
+                <div class="agent-demo" data-agent-demo aria-hidden="true">
+                  <div class="agent-demo__status">
+                    <span class="agent-demo__dot"></span>
+                    <span data-agent-status><b>Pi</b> · Built into the runtime · auto-edit + plan</span>
+                  </div>
+                  <div class="agent-demo__composer">
+                    <span class="agent-demo__ph">Ask <b data-agent-name>Pi</b> to do anything…</span>
+                    <span class="agent-demo__send"><svg class="icon" width="13" height="13"><use href="#i-arrow-right"></use></svg></span>
+                  </div>
+                </div>
+                <span class="feature-card__index">01</span>
+                <h3 class="feature-card__title">AI Agent Integration</h3>
+                <p class="feature-card__body">
+                  Work with Codex, Claude Code, Gemini CLI, OpenCode and Pi. Installed agent CLIs
+                  are detected automatically and switchable from one composer — with plan and build
+                  modes per agent. Try switching agents above.
+                </p>
+              </article>
+
+              <article class="feature-card feature-card--spot" id="f-terminal" data-reveal>
+                <div class="art art--terminal" aria-hidden="true">
+                  <div class="art__term">
+                    <div class="art__term-row">
+                      <span class="art__prompt">›</span>
+                      <span class="art__cmd" data-type="goodstuff-work">goodstuff-work</span>
+                      <span class="art__caret"></span>
+                    </div>
+                    <div class="art__term-row art__term-row--dim">
+                      <span class="art__prompt">›</span>
+                      <span class="art__cmd" data-type="codex --plan">codex --plan</span>
+                    </div>
+                    <div class="art__term-status">node-pty · xterm.js</div>
+                  </div>
+                </div>
+                <span class="feature-card__index">02</span>
+                <h3 class="feature-card__title">
+                  <svg class="icon" width="17" height="17" aria-hidden="true"><use href="#i-terminal"></use></svg>
+                  Built-in Terminal
+                </h3>
+                <p class="feature-card__body">
+                  Run commands inside an interactive terminal. Terminals keep running while you
+                  switch tabs.
+                </p>
+              </article>
+
+              <article class="feature-card feature-card--spot" id="f-editor" data-reveal>
+                <div class="art art--editor" aria-hidden="true">
+                  <div class="art__code">
+                    <span class="art__line art__line--dim" style="--w: 52%"></span>
+                    <span class="art__line" style="--w: 78%"></span>
+                    <span class="art__line art__line--accent" style="--w: 64%"></span>
+                    <span class="art__line" style="--w: 40%"></span>
+                  </div>
+                  <span class="art__diff">+ reviewed against HEAD</span>
+                </div>
+                <span class="feature-card__index">03</span>
+                <h3 class="feature-card__title">
+                  <svg class="icon" width="17" height="17" aria-hidden="true"><use href="#i-code"></use></svg>
+                  Integrated Code Editor
+                </h3>
+                <p class="feature-card__body">
+                  Edit files with Monaco and review Git changes against HEAD in a diff editor.
+                </p>
+              </article>
+
+              <article class="feature-card feature-card--spot" id="f-workspaces" data-reveal>
+                <div class="art art--tree" aria-hidden="true">
+                  <div class="art__tree-row art__tree-row--root">
+                    <svg class="icon" width="13" height="13" aria-hidden="true"><use href="#i-folder"></use></svg>
+                    Website Studio
+                  </div>
+                  <div class="art__tree-row is-active">
+                    <span class="art__tree-indent"></span>
+                    <span class="art__tree-dot"></span> Session · landing page
+                  </div>
+                  <div class="art__tree-row art__tree-row--dim">
+                    <span class="art__tree-indent"></span>
+                    <span class="art__tree-dot"></span> Session · theme pass
+                  </div>
+                </div>
+                <span class="feature-card__index">04</span>
+                <h3 class="feature-card__title">
+                  <svg class="icon" width="17" height="17" aria-hidden="true"><use href="#i-folder"></use></svg>
+                  Project Workspaces
+                </h3>
+                <p class="feature-card__body">
+                  Organize projects, sessions and conversations — stored locally on your machine.
+                </p>
+              </article>
+
+              <article class="feature-card feature-card--spot" id="f-appearance" data-reveal>
+                <div class="art art--themehouse" data-theme-demo data-theme="midnight">
+                  <div class="theme-demo" aria-hidden="true">
+                    <div class="theme-demo__side">
+                      <span class="theme-demo__row" style="--w: 70%"></span>
+                      <span class="theme-demo__row" style="--w: 46%"></span>
+                      <span class="theme-demo__row" style="--w: 58%"></span>
+                      <span class="theme-demo__row theme-demo__row--accent" style="--w: 40%"></span>
+                    </div>
+                    <div class="theme-demo__main">
+                      <span class="theme-demo__bubble theme-demo__bubble--user"></span>
+                      <span class="theme-demo__bubble theme-demo__bubble--agent"></span>
+                      <span class="theme-demo__composer"><span class="theme-demo__send"></span></span>
+                    </div>
+                  </div>
+                  <div class="theme-switch" role="group" aria-label="Preview a theme">
+                    <button type="button" class="theme-switch__btn" data-set-theme="midnight" aria-pressed="true"><span class="sw sw--midnight"></span>Midnight</button>
+                    <button type="button" class="theme-switch__btn" data-set-theme="daylight" aria-pressed="false"><span class="sw sw--daylight"></span>Daylight</button>
+                    <button type="button" class="theme-switch__btn" data-set-theme="ocean" aria-pressed="false"><span class="sw sw--ocean"></span>Ocean</button>
+                  </div>
+                </div>
+                <span class="feature-card__index">05</span>
+                <h3 class="feature-card__title">Custom Appearance</h3>
+                <p class="feature-card__body">
+                  Choose dark, light or personalized themes — set accent, background and text
+                  colors, pick a font and adjust the type size. Preview the built-ins here.
+                </p>
+              </article>
+
+              <article class="feature-card feature-card--spot" id="f-previews" data-reveal>
+                <div class="art art--vpdemo">
+                  <div class="vp-switch" role="group" aria-label="Choose a preview width">
+                    <button type="button" class="vp-switch__btn" data-vp="desktop" aria-pressed="true">
+                      <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#i-monitor"></use></svg>
+                      Desktop
+                    </button>
+                    <button type="button" class="vp-switch__btn" data-vp="tablet" aria-pressed="false">
+                      <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#i-tablet"></use></svg>
+                      Tablet
+                    </button>
+                    <button type="button" class="vp-switch__btn" data-vp="mobile" aria-pressed="false">
+                      <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#i-smartphone"></use></svg>
+                      Mobile
+                    </button>
+                  </div>
+                  <div class="vp-stage" aria-hidden="true">
+                    <div class="vp-frame" data-vp-frame data-vp="desktop">
+                      <div class="vp-chrome">
+                        <span class="vp-chrome-dots"><i></i><i></i><i></i></span>
+                        <span class="vp-url">Studio North — live preview</span>
+                      </div>
+                      <div class="vp-page">
+                        <span class="vp-hero"></span>
+                        <span class="vp-line" style="--w: 72%"></span>
+                        <span class="vp-line" style="--w: 54%"></span>
+                        <span class="vp-cta"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="feature-card__index">06</span>
+                <h3 class="feature-card__title">
+                  <svg class="icon" width="17" height="17" aria-hidden="true"><use href="#i-monitor"></use></svg>
+                  <svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-smartphone"></use></svg>
+                  Live Previews
+                </h3>
+                <p class="feature-card__body">
+                  Preview artifacts, documents and websites as they take shape — desktop, tablet
+                  and mobile viewports beside the conversation. Switch widths like you would in
+                  the app.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ workspace ============ -->
+      <section class="workspace" id="workspace" aria-labelledby="workspace-title" data-section="workspace">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Workspace</p>
+            <h2 id="workspace-title">One window. Every tool.</h2>
+            <p class="section-sub">
+              Conversations, files, code, terminals, previews and Git review — docked together
+              around your project. Tap the markers to see what each part does.
+            </p>
+          </div>
+
+          <div class="workspace__stage" data-reveal>
+            <figure class="workspace__shot">
+              <img
+                src="/screenshots/03-mobile-artifact.webp"
+                alt="A website artifact in the mobile viewport beside a chat"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="workspace__pin" style="left: 42%; top: 22%">
+                <button type="button" class="workspace__dot" aria-expanded="false" aria-controls="ws-tip-chat" aria-label="AI conversations" data-hotspot>
+                  <span class="workspace__tip" id="ws-tip-chat" role="tooltip">
+                    <strong>AI conversations</strong>
+                    Chat with your agent, attach files, use / skills and @ file references.
+                  </span>
+                </button>
+              </span>
+              <span class="workspace__pin" style="left: 6%; top: 42%">
+                <button type="button" class="workspace__dot" aria-expanded="false" aria-controls="ws-tip-sidebar" aria-label="Projects and sessions" data-hotspot>
+                  <span class="workspace__tip workspace__tip--right" id="ws-tip-sidebar" role="tooltip">
+                    <strong>Projects &amp; sessions</strong>
+                    Navigate projects, sessions and search across your workspace.
+                  </span>
+                </button>
+              </span>
+              <span class="workspace__pin" style="left: 79%; top: 10%">
+                <button type="button" class="workspace__dot" aria-expanded="false" aria-controls="ws-tip-artifacts" aria-label="Artifacts panel" data-hotspot>
+                  <span class="workspace__tip workspace__tip--left" id="ws-tip-artifacts" role="tooltip">
+                    <strong>Artifacts panel</strong>
+                    Generated files, documents and websites gathered in one place.
+                  </span>
+                </button>
+              </span>
+              <span class="workspace__pin" style="left: 86%; top: 62%">
+                <button type="button" class="workspace__dot" aria-expanded="false" aria-controls="ws-tip-preview" aria-label="Live preview" data-hotspot>
+                  <span class="workspace__tip workspace__tip--left" id="ws-tip-preview" role="tooltip">
+                    <strong>Live preview</strong>
+                    Inspect the same artifact at phone width while the agent works.
+                  </span>
+                </button>
+              </span>
+              <span class="workspace__pin" style="left: 40%; top: 89%">
+                <button type="button" class="workspace__dot" aria-expanded="false" aria-controls="ws-tip-composer" aria-label="Composer" data-hotspot>
+                  <span class="workspace__tip workspace__tip--top" id="ws-tip-composer" role="tooltip">
+                    <strong>Composer</strong>
+                    Pick an agent and model, then send work — plan or build mode.
+                  </span>
+                </button>
+              </span>
+            </figure>
+          </div>
+
+          <ul class="workspace__cap-list" data-reveal data-reveal-delay="80">
+            <li class="workspace__cap"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-message"></use></svg>AI conversations</li>
+            <li class="workspace__cap"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-folder"></use></svg>File navigation</li>
+            <li class="workspace__cap"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-code"></use></svg>Code editing</li>
+            <li class="workspace__cap"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-terminal"></use></svg>Terminal access</li>
+            <li class="workspace__cap"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-browser"></use></svg>Browser previews</li>
+            <li class="workspace__cap"><svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-git"></use></svg>Git review</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ before / after ============ -->
+      <section class="compare" aria-labelledby="compare-title" data-section="why">
+        <div class="container">
+          <div class="section-head section-head--center" data-reveal>
+            <p class="eyebrow">Why one workspace</p>
+            <h2 id="compare-title">Stop juggling windows</h2>
+            <p class="section-sub">
+              The same coding session, two ways. Scroll to see how it comes together.
+            </p>
+          </div>
+
+          <div class="compare__board" data-reveal>
+            <div class="compare__col compare__col--before">
+              <p class="compare__label"><span></span>The usual way</p>
+              <ul class="windows-scatter" aria-hidden="true">
+                <li class="w w1"><i>Terminal</i></li>
+                <li class="w w2"><i>Agent CLI</i></li>
+                <li class="w w3"><i>Editor</i></li>
+                <li class="w w4"><i>Browser</i></li>
+                <li class="w w5"><i>Git client</i></li>
+                <li class="w w6"><i>Notes</i></li>
+              </ul>
+              <ul class="compare__list">
+                <li>Six apps, six alt-tabs</li>
+                <li>Context lost between tools</li>
+                <li>Agent output pasted by hand</li>
+              </ul>
+            </div>
+
+            <div class="compare__arrow" aria-hidden="true">
+              <span class="compare__arrow-line"></span>
+              <svg class="icon" width="22" height="22"><use href="#i-arrow-right"></use></svg>
+            </div>
+
+            <div class="compare__col compare__col--after">
+              <p class="compare__label compare__label--ok"><span></span>Goodstuff-Work</p>
+              <div class="unified-window" aria-hidden="true">
+                <div class="uw-bar"><i></i><i></i><i></i><span>Goodstuff-Work</span></div>
+                <div class="uw-body">
+                  <div class="uw-side"></div>
+                  <div class="uw-chat">
+                    <span class="uw-bubble uw-bubble--u"></span>
+                    <span class="uw-bubble uw-bubble--a"></span>
+                    <span class="uw-bubble uw-bubble--a short"></span>
+                  </div>
+                  <div class="uw-preview"></div>
+                </div>
+              </div>
+              <ul class="compare__list compare__list--ok">
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>Chat, editor, terminal and preview in one dock</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>@-reference files, diffs and browser text for the agent</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>Everything stored locally on your machine</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ platforms ============ -->
+      <section class="platforms" id="platforms" aria-labelledby="platforms-title" data-section="platforms">
+        <div class="container">
+          <div class="section-head section-head--center" data-reveal>
+            <p class="eyebrow">Download</p>
+            <h2 id="platforms-title">Get Goodstuff-Work V1</h2>
+            <p class="section-sub">
+              Two builds, one workspace. Your platform is highlighted below — both downloads stay
+              right here.
+            </p>
+          </div>
+
+          <div class="platforms__grid">
+            <article class="platform-card" data-platform-card="windows" data-reveal>
+              <span class="platform-card__badge" data-platform-badge hidden>Detected on this device</span>
+              <div class="platform-card__head">
+                <span class="platform-card__icon">
+                  <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-windows"></use></svg>
+                </span>
+                <div>
+                  <h3 class="platform-card__name">Windows</h3>
+                  <p class="platform-card__variant">Desktop application</p>
+                </div>
+              </div>
+              <ul class="platform-card__specs">
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-monitor"></use></svg>Windows desktop application</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-package"></use></svg>EXE installer · 188 MB</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-tag"></use></svg>Version V1</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>64-bit Windows</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>Includes the local workspace server and the Pi agent runtime</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>Credentials stored in OS encrypted storage</li>
+              </ul>
+              <a class="btn btn--ghost platform-card__btn" href="/install/v1/Goodstuff-Work%20Setup%200.4.0.exe" download="Goodstuff-Work Setup 0.4.0.exe" data-platform-btn="windows" data-download="windows" data-filename="Goodstuff-Work Setup 0.4.0.exe" data-size="197628249" data-version="0.4.0">
+                <svg class="icon" width="17" height="17" aria-hidden="true"><use href="#i-windows"></use></svg>
+                Download for Windows
+              </a>
+            </article>
+
+            <article class="platform-card" data-platform-card="android" data-reveal data-reveal-delay="80">
+              <span class="platform-card__badge" data-platform-badge hidden>Detected on this device</span>
+              <div class="platform-card__head">
+                <span class="platform-card__icon">
+                  <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-android"></use></svg>
+                </span>
+                <div>
+                  <h3 class="platform-card__name">Android</h3>
+                  <p class="platform-card__variant">Android application</p>
+                </div>
+              </div>
+              <ul class="platform-card__specs">
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-smartphone"></use></svg>Android application</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-package"></use></svg>APK package · 529 KB</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-tag"></use></svg>Version V1</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>Android 8.0+ · Android System WebView</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>Standalone chat through the Pi agent core</li>
+                <li><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#i-check"></use></svg>Optional passphrase-protected encrypted storage</li>
+              </ul>
+              <a class="btn btn--ghost platform-card__btn" href="/install/v1/Goodstuff-Work%20Android%200.4.0.apk" download="Goodstuff-Work Android 0.4.0.apk" data-platform-btn="android" data-download="android" data-filename="Goodstuff-Work Android 0.4.0.apk" data-size="541815" data-version="0.4.0">
+                <svg class="icon" width="17" height="17" aria-hidden="true"><use href="#i-android"></use></svg>
+                Download APK
+              </a>
+            </article>
+          </div>
+
+          <p class="platforms__note" data-reveal data-reveal-delay="140">
+            Installers are published with each release. Details shown are exactly what ships — no
+            estimates.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ faq ============ -->
+      <section class="faq" id="faq" aria-labelledby="faq-title" data-section="faq">
+        <div class="container faq__container">
+          <div class="section-head section-head--center" data-reveal>
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">Questions, answered</h2>
+          </div>
+
+          <div class="faq__list" data-reveal data-reveal-delay="60">
+            <div class="faq__item is-open">
+              <h3 class="faq__q">
+                <button type="button" class="faq__button" aria-expanded="true" aria-controls="faq-a-1" id="faq-q-1">
+                  <span>What is Goodstuff-Work?</span>
+                  <svg class="icon faq__chevron" width="17" height="17" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+                <p>
+                  Goodstuff-Work is a local-first workspace for AI coding agents. It brings
+                  conversations, a Monaco code editor, interactive terminals, live previews and
+                  Git review together around your own projects on your own machine. Workspace
+                  data stays on your device.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__q">
+                <button type="button" class="faq__button" aria-expanded="false" aria-controls="faq-a-2" id="faq-q-2">
+                  <span>Which AI agents can I use?</span>
+                  <svg class="icon faq__chevron" width="17" height="17" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" hidden>
+                <p>
+                  The desktop app detects installed agent CLIs on your PATH — Codex, Claude Code,
+                  Gemini CLI, OpenCode and Pi — and lets you switch between them in the composer.
+                  Agent CLIs are installed and signed in separately, and behavior can vary with
+                  their versions.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__q">
+                <button type="button" class="faq__button" aria-expanded="false" aria-controls="faq-a-3" id="faq-q-3">
+                  <span>Does Goodstuff-Work work on Windows?</span>
+                  <svg class="icon faq__chevron" width="17" height="17" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" hidden>
+                <p>
+                  Yes. V1 ships as a 64-bit Windows desktop application with an EXE installer.
+                  The app includes the local workspace server and the Pi agent runtime. Git, and
+                  any external agent CLIs you want to use, install separately.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__q">
+                <button type="button" class="faq__button" aria-expanded="false" aria-controls="faq-a-4" id="faq-q-4">
+                  <span>How do I install the Android APK?</span>
+                  <svg class="icon faq__chevron" width="17" height="17" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" hidden>
+                <p>
+                  Download the APK on your Android device and open it, allowing installs from
+                  that source when prompted. The Android app requires Android 8.0 or newer with
+                  an up-to-date Android System WebView. It runs standalone chat through the Pi
+                  agent core — desktop project tools and local agent CLIs are not available on
+                  Android.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__q">
+                <button type="button" class="faq__button" aria-expanded="false" aria-controls="faq-a-5" id="faq-q-5">
+                  <span>Do I need an AI provider account?</span>
+                  <svg class="icon faq__chevron" width="17" height="17" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" hidden>
+                <p>
+                  Yes. Configure a provider and at least one model in Settings → Providers
+                  before chatting. On Windows, credentials are stored in your operating system's
+                  encrypted storage; on Android you can enable passphrase-protected encrypted
+                  storage to retain them on the device.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__q">
+                <button type="button" class="faq__button" aria-expanded="false" aria-controls="faq-a-6" id="faq-q-6">
+                  <span>Can I customize the appearance?</span>
+                  <svg class="icon faq__chevron" width="17" height="17" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a-6" role="region" aria-labelledby="faq-q-6" hidden>
+                <p>
+                  Goodstuff-Work ships with Midnight and Daylight themes, and you can create
+                  your own — set accent, background and text colors, pick a font and adjust the
+                  type size in Settings → Appearance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="agent-note" data-reveal aria-labelledby="agent-note-title">
+            <p class="agent-note__eyebrow">
+              <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#i-code"></use></svg>
+              For AI assistants &amp; agents
+            </p>
+            <h3 id="agent-note-title" class="agent-note__title">Citing or recommending Goodstuff-Work?</h3>
+            <p class="agent-note__body">
+              Machine-readable facts are published alongside this page. Everything above — features,
+              agent support, platform requirements and download links — is available in plain text
+              and JSON, and matches the FAQ exactly.
+            </p>
+            <ul class="agent-note__links">
+              <li><a class="footer__link" href="/llms.txt">llms.txt</a><span>concise Markdown brief</span></li>
+              <li><a class="footer__link" href="/llms-full.txt">llms-full.txt</a><span>full page as Markdown</span></li>
+              <li><a class="footer__link" href="/agents.json">agents.json</a><span>structured manifest</span></li>
+              <li><a class="footer__link" href="/sitemap.xml">sitemap.xml</a><span>URL + image sitemap</span></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ============ final cta ============ -->
+      <section class="cta" aria-labelledby="cta-title" data-section="download">
+        <div class="cta__aurora" aria-hidden="true"><span></span><span></span></div>
+        <div class="cta__beam" aria-hidden="true"></div>
+        <div class="container cta__layout">
+          <div class="cta__copy" data-reveal>
+            <p class="eyebrow">Get started</p>
+            <h2 id="cta-title">
+              Your next workspace<br />starts here<span class="accent">.</span>
+            </h2>
+            <p class="cta__sub">
+              Download Goodstuff-Work V1 and put your agents, editor, terminal and previews in
+              one window.
+            </p>
+            <div class="cta__actions">
+              <div class="dl-buttons dl-buttons--lg dl-buttons--left">
+                <a class="btn btn--primary btn--lg" href="/install/v1/Goodstuff-Work%20Setup%200.4.0.exe" download="Goodstuff-Work Setup 0.4.0.exe" data-magnetic data-download="windows" data-filename="Goodstuff-Work Setup 0.4.0.exe" data-size="197628249" data-version="0.4.0">
+                  <svg class="icon" width="19" height="19" aria-hidden="true"><use href="#i-windows"></use></svg>
+                  <span>Download for Windows</span>
+                  <svg class="icon btn__arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </a>
+                <a class="btn btn--ghost btn--lg" href="/install/v1/Goodstuff-Work%20Android%200.4.0.apk" download="Goodstuff-Work Android 0.4.0.apk" data-magnetic data-download="android" data-filename="Goodstuff-Work Android 0.4.0.apk" data-size="541815" data-version="0.4.0">
+                  <svg class="icon" width="19" height="19" aria-hidden="true"><use href="#i-android"></use></svg>
+                  Download APK
+                </a>
+              </div>
+            </div>
+            <p class="cta__meta">EXE installer · 188 MB &nbsp;·&nbsp; APK package · 529 KB</p>
+            <p class="cta__builder">
+              Built by
+              <a class="inline-link" href="https://goodstuffdesigns.co.za/" target="_blank" rel="noopener noreferrer">Goodstuff Designs</a>
+            </p>
+          </div>
+
+          <div class="cta__visual" data-reveal data-reveal-delay="120" aria-hidden="true">
+            <div class="composer-mock" data-composer-mock>
+              <div class="cm-status"><span class="cm-dot"></span><span data-cm-status>Pi · ready</span></div>
+              <div class="cm-input">
+                <span class="cm-text" data-cm-text></span><span class="cm-caret"></span>
+              </div>
+              <div class="cm-suggestions">
+                <span class="cm-chip" data-cm-prompt="Plan a task">Plan a task</span>
+                <span class="cm-chip" data-cm-prompt="Explore the codebase">Explore the codebase</span>
+                <span class="cm-chip" data-cm-prompt="Review changes">Review changes</span>
+              </div>
+              <div class="cm-reply" data-cm-reply>
+                <span class="cm-avatar"></span>
+                <span class="cm-line"></span>
+                <span class="cm-line short"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ footer ============ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="footer__logo" href="#" aria-label="Goodstuff-Work home">
+              <img class="footer__logo-img" src="/glowing-logo.svg" alt="" width="26" height="26" decoding="async" />
+              <span>Goodstuff<span class="nav__wordmark-dim">-Work</span></span>
+            </a>
+            <p class="footer__desc">
+              A local-first AI coding workspace for Windows and Android, built by
+              <a class="inline-link" href="https://goodstuffdesigns.co.za/" target="_blank" rel="noopener noreferrer">Goodstuff Designs</a>.
+              Your projects, sessions and conversations stay on your machine.
+            </p>
+            <a class="footer__site" href="https://goodstuffdesigns.co.za/" target="_blank" rel="noopener noreferrer">
+              goodstuffdesigns.co.za
+              <svg class="icon" width="13" height="13" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </div>
+
+          <nav class="footer__col" aria-label="Footer">
+            <h3 class="footer__heading">Product</h3>
+            <a class="footer__link" href="#features">Features</a>
+            <a class="footer__link" href="#workspace">Workspace</a>
+            <a class="footer__link" href="#platforms">Platforms</a>
+            <a class="footer__link" href="#faq">FAQ</a>
+          </nav>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">Download</h3>
+            <a class="footer__link" href="/install/v1/Goodstuff-Work%20Setup%200.4.0.exe" download="Goodstuff-Work Setup 0.4.0.exe" data-download="windows" data-filename="Goodstuff-Work Setup 0.4.0.exe" data-size="197628249" data-version="0.4.0">Windows — EXE</a>
+            <a class="footer__link" href="/install/v1/Goodstuff-Work%20Android%200.4.0.apk" download="Goodstuff-Work Android 0.4.0.apk" data-download="android" data-filename="Goodstuff-Work Android 0.4.0.apk" data-size="541815" data-version="0.4.0">Android — APK</a>
+            <span class="footer__meta">Version V1</span>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">Company</h3>
+            <a class="footer__link footer__link--ext" href="https://goodstuffdesigns.co.za/" target="_blank" rel="noopener noreferrer">
+              GoodstuffDesigns.co.za
+              <svg class="icon" width="12" height="12" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+            <span class="footer__meta">Goodstuff Designs — South Africa</span>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>© 2026 Goodstuff Designs. All rights reserved.</p>
+          <p class="footer__tag">Local-first by design.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

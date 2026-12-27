@@ -1,0 +1,76 @@
+# nginx — Goodstuff-Work launch site on its own subdomain
+# https://work.goodstuffdesigns.co.za
+#
+# Put this file in /etc/nginx/conf.d/goodstuff-work.conf. Assumes the site
+# files are deployed to /var/www/goodstuff-work. Add your certbot ssl_certificate
+# paths where indicated.
+
+# HTTP -> HTTPS
+server {
+  listen 80;
+  listen [::]:80;
+  server_name work.goodstuffdesigns.co.za;
+  return 301 https://$host$request_uri;
+}
+
+server {
+  listen 443 ssl http2;
+  listen [::]:443 ssl http2;
+  server_name work.goodstuffdesigns.co.za;
+
+  # ssl_certificate     /etc/letsencrypt/live/work.goodstuffdesigns.co.za/fullchain.pem;
+  # ssl_certificate_key /etc/letsencrypt/live/work.goodstuffdesigns.co.za/privkey.pem;
+
+  root /var/www/goodstuff-work;
+  index index.html;
+  try_files $uri $uri/ $uri/index.html =404;
+
+  add_header X-Content-Type-Options nosniff always;
+  add_header X-Frame-Options DENY always;
+  add_header Referrer-Policy strict-origin-when-cross-origin always;
+  add_header Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()" always;
+  add_header Strict-Transport-Security "max-age=63072000; includeSubDomains; preload" always;
+
+  # HTML: always fresh
+  location = /index.html {
+    add_header Cache-Control "public, max-age=0, must-revalidate";
+    add_header X-Content-Type-Options nosniff always;
+  }
+
+  # Installers: correct MIME types, forced download, immutable cache
+  # (filenames are versioned, so they never change in place)
+  location ~* ^/install/v1/.+\.exe$ {
+    types { }
+    default_type application/vnd.microsoft.portable-executable;
+    add_header Content-Disposition 'attachment; filename="Goodstuff-Work Setup 0.4.0.exe"';
+    add_header Cache-Control "public, max-age=31536000, immutable";
+    add_header X-Content-Type-Options nosniff always;
+  }
+
+  location ~* ^/install/v1/.+\.apk$ {
+    types { }
+    default_type application/vnd.android.package-archive;
+    add_header Cache-Control "public, max-age=31536000, immutable";
+    add_header X-Content-Type-Options nosniff always;
+  }
+
+  # Static assets
+  location /assets/ {
+    add_header Cache-Control "public, max-age=604800";
+  }
+
+  location /screenshots/ {
+    add_header Cache-Control "public, max-age=2592000";
+  }
+
+  # Never expose source material, verification captures, build scripts or this config
+  location ~ ^/(launcher-media|shots|scripts|deploy)/ {
+    deny all;
+    return 404;
+  }
+
+  # Compress text assets
+  gzip on;
+  gzip_min_length 1024;
+  gzip_types text/css application/javascript image/svg+xml application/xml text/plain application/manifest+json application/json;
+}

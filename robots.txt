@@ -1,0 +1,51 @@
+# Goodstuff-Work — https://work.goodstuffdesigns.co.za/
+# All well-behaved crawlers are welcome, including AI search and agent crawlers.
+
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search / assistant crawlers (mirrors goodstuffdesigns.co.za)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Machine-readable companions for AI assistants (explicitly allowed)
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /agents.json
+
+# Keep crawlers out of source material and verification captures
+Disallow: /launcher-media/
+Disallow: /shots/
+Disallow: /scripts/
+
+# Installer files are fine to discover but not useful to index as pages
+Noindex: /install/
+
+Sitemap: https://work.goodstuffdesigns.co.za/sitemap.xml

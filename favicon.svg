@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 104">
+  <defs>
+    <filter id="b" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+  </defs>
+  <rect width="104" height="104" rx="21" fill="#0b0b0b"/>
+  <g transform="translate(10)" fill="none" stroke="#65dfae" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <g opacity=".5" filter="url(#b)">
+      <path d="M42 12C22 12 8 26 8 46s14 34 34 34c16 0 28-10 32-24H58c-3 8-9 12-16 12-12 0-20-8-20-22s8-22 20-22c8 0 14 4 16 12h16c-4-14-16-24-32-24"/>
+      <rect x="48" y="40" width="28" height="12" rx="3"/>
+    </g>
+    <g stroke="#4fd9a6">
+      <path d="M42 12C22 12 8 26 8 46s14 34 34 34c16 0 28-10 32-24H58c-3 8-9 12-16 12-12 0-20-8-20-22s8-22 20-22c8 0 14 4 16 12h16c-4-14-16-24-32-24"/>
+      <rect x="48" y="40" width="28" height="12" rx="3"/>
+    </g>
+  </g>
+</svg>

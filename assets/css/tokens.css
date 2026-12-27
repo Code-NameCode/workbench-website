@@ -1,0 +1,55 @@
+/* ---------------------------------------------------------------------------
+   Goodstuff-Work launch site — design tokens
+   Near-black canvas, charcoal surfaces, emerald light.
+--------------------------------------------------------------------------- */
+:root {
+  /* surfaces */
+  --bg: #080808;
+  --surface: #141414;
+  --surface-2: #181a19;
+  --surface-3: #1e2020;
+  --ink-well: #0b0c0c;
+
+  /* lines */
+  --border: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.13);
+
+  /* emerald */
+  --emerald: #65dfae;
+  --emerald-bright: #8ff0c8;
+  --emerald-deep: #00a87a;
+  --emerald-ink: #06130d;
+  --emerald-tint: rgba(101, 223, 174, 0.1);
+  --emerald-tint-strong: rgba(101, 223, 174, 0.2);
+
+  /* text */
+  --text: #f4f7f5;
+  --text-2: #b3bab6;
+  --text-3: #86908b;
+
+  /* type */
+  --font-sans: 'Inter', -apple-system, 'Segoe UI', system-ui, Roboto, sans-serif;
+  --tracking-tight: -0.025em;
+  --tracking-tighter: -0.035em;
+
+  /* layout */
+  --container: 1170px;
+  --nav-h: 66px;
+  --radius-s: 9px;
+  --radius-m: 13px;
+  --radius-l: 18px;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 0.4s;
+
+  /* light */
+  --glow: 0 0 90px -12px rgba(101, 223, 174, 0.28);
+  --shadow-deep: 0 24px 70px -24px rgba(0, 0, 0, 0.85);
+  --shadow-frame:
+    0 40px 110px -30px rgba(0, 0, 0, 0.9),
+    0 0 130px -50px rgba(101, 223, 174, 0.3);
+
+  /* focus */
+  --focus-ring: 0 0 0 2px rgba(8, 8, 8, 1), 0 0 0 4px rgba(101, 223, 174, 0.75);
+}

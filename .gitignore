@@ -1,0 +1,9 @@
+# Local verification captures (regenerated on demand; the curated set lives in docs/)
+shots/
+
+# Source material — the PNG masters the WebP screenshots are built from
+launcher-media/
+
+*.log
+.DS_Store
+Thumbs.db

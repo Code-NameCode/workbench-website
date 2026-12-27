@@ -1,0 +1,54 @@
+# Goodstuff-Work
+
+> Goodstuff-Work is a local-first AI coding workspace for Windows and Android. One window for AI agents (Codex, Claude Code, Gemini CLI, OpenCode, Pi), a Monaco code editor, real interactive terminals, live previews and Git review. Workspace data stays on the user's machine. Built by Goodstuff Designs (South Africa). Free download, no account required for the app itself; users supply their own AI provider credentials.
+
+Key facts:
+- Product name: Goodstuff-Work
+- Publisher: Goodstuff Designs — https://goodstuffdesigns.co.za/
+- Website: https://work.goodstuffdesigns.co.za/
+- Current release: V1 (version 0.4.0)
+- Platforms: 64-bit Windows (EXE installer, 188 MB), Android 8.0+ with up-to-date System WebView (APK, 529 KB)
+- License model: free download; users configure their own AI provider and models
+- Data handling: local-first; workspace data stored on the device; credentials in OS encrypted storage (Windows) or optional passphrase-encrypted storage (Android)
+
+## Downloads
+
+- Windows EXE: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe
+- Android APK: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk
+
+## Supported AI agents (desktop)
+
+Codex, Claude Code, Gemini CLI, OpenCode and Pi. Installed agent CLIs are detected on PATH; Codex, Claude, Gemini and OpenCode have CLI adapters, Pi is built into the runtime. Agent CLIs are installed and signed in separately; behaviour varies by CLI version. Plan and build modes are available per agent.
+
+## Features
+
+- AI agent integration with a single composer for all agents
+- Integrated Monaco code editor; Git diff review against HEAD
+- Built-in interactive terminal (node-pty, xterm.js); terminals keep running across tab switches
+- Project workspaces: projects, sessions and conversations, stored locally
+- Live previews for artifacts, documents and websites at desktop / tablet / mobile widths
+- Custom appearance: Midnight and Daylight themes, or create your own (colors, font, type size)
+
+## Android specifics
+
+The Android app provides standalone chat through the Pi agent core and connects directly to compatible provider APIs. Desktop project tools (editor, terminal, previews, Git review) and local agent CLIs are not available on Android.
+
+## Setup
+
+Windows: run the installer, then configure a provider and at least one model in Settings → Providers. Git and any external agent CLIs install separately.
+Android: open the APK on the device and allow installs from that source when prompted.
+
+## Sections
+
+- [Home](https://work.goodstuffdesigns.co.za/): hero, downloads, app tour
+- [Features](https://work.goodstuffdesigns.co.za/#features): agents, terminal, editor, workspaces, appearance, previews
+- [Workspace](https://work.goodstuffdesigns.co.za/#workspace): annotated screenshot of the unified layout
+- [Platforms](https://work.goodstuffdesigns.co.za/#platforms): Windows and Android download cards
+- [FAQ](https://work.goodstuffdesigns.co.za/#faq): six common questions
+- [Full page text](https://work.goodstuffdesigns.co.za/llms-full.txt): complete page content as Markdown
+- [Machine-readable manifest](https://work.goodstuffdesigns.co.za/agents.json): product, downloads, FAQ in JSON
+
+## Optional
+
+- [Company site](https://goodstuffdesigns.co.za/): Goodstuff Designs — IT, web design and hosting, South Africa
+- [Agent policy](https://work.goodstuffdesigns.co.za/robots.txt): crawler access rules; AI crawlers are welcome

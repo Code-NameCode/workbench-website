@@ -1,0 +1,122 @@
+# Goodstuff-Work — Your AI coding workspace
+
+> One powerful workspace for AI agents, code, terminals and projects. Built for developers who want full control.
+> Goodstuff-Work V1 — now available for Windows and Android.
+
+Source: https://work.goodstuffdesigns.co.za/
+Publisher: Goodstuff Designs — https://goodstuffdesigns.co.za/
+Last updated: 2026-12-27
+
+---
+
+## Downloads
+
+| Platform | File | Size | Requirements | Link |
+| --- | --- | --- | --- | --- |
+| Windows | Goodstuff-Work Setup 0.4.0.exe (EXE installer) | 188 MB | 64-bit Windows | https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe |
+| Android | Goodstuff-Work Android 0.4.0.apk (APK package) | 529 KB | Android 8.0+ · Android System WebView | https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk |
+
+Local-first — your workspace stays on your machine. No account is required for the app; you configure your own AI provider.
+
+## App tour
+
+Real screens from the V1 desktop app:
+
+1. **Start a session** — new session screen with quick actions (Plan a task, Explore the codebase, Review changes, Draft documentation) and the composer.
+2. **Review agent activity** — a chat showing a collapsed activity group and a response.
+3. **Preview mobile layouts** — a website artifact in the mobile viewport beside a chat.
+4. **Create a custom theme** — appearance settings with Ocean colors and font size controls.
+5. **Inspect a desktop preview** — a fullscreen desktop website artifact preview.
+6. **Switch appearance** — the workspace in the Daylight theme.
+
+## Why one workspace
+
+The usual way: six apps, six alt-tabs, context lost between tools, agent output pasted by hand.
+
+Goodstuff-Work: chat, editor, terminal and preview in one dock; @-reference files, diffs and browser text for the agent; everything stored locally on your machine.
+
+## Features
+
+### 01 · AI Agent Integration
+Work with Codex, Claude Code, Gemini CLI, OpenCode and Pi. Installed agent CLIs are detected automatically and switchable from one composer — with plan and build modes per agent.
+
+Agent status by CLI:
+- Codex — CLI adapter · plan + build modes
+- Claude Code — CLI adapter · plan permission mode
+- Gemini CLI — CLI adapter · plan approval mode
+- OpenCode — CLI adapter · plan agent
+- Pi — built into the runtime · auto-edit + plan
+
+### 02 · Built-in Terminal
+Run commands inside an interactive terminal (node-pty, xterm.js). Terminals keep running while you switch tabs.
+
+### 03 · Integrated Code Editor
+Edit files with Monaco and review Git changes against HEAD in a diff editor.
+
+### 04 · Project Workspaces
+Organize projects, sessions and conversations — stored locally on your machine.
+
+### 05 · Custom Appearance
+Choose dark, light or personalized themes — set accent, background and text colors, pick a font and adjust the type size. Built-in themes: Midnight and Daylight; custom themes such as Ocean can be created.
+
+### 06 · Live Previews
+Preview artifacts, documents and websites as they take shape — desktop, tablet and mobile viewports beside the conversation.
+
+## Workspace
+
+One window. Every tool. Conversations, files, code, terminals, previews and Git review docked together around your project.
+
+- **AI conversations** — chat with your agent, attach files, use / skills and @ file references.
+- **Projects & sessions** — navigate projects, sessions and search across your workspace.
+- **Artifacts panel** — generated files, documents and websites gathered in one place.
+- **Live preview** — inspect the same artifact at phone width while the agent works.
+- **Composer** — pick an agent and model, then send work — plan or build mode.
+
+## Platforms
+
+**Windows — Desktop application**
+- Windows desktop application
+- EXE installer · 188 MB
+- Version V1
+- 64-bit Windows
+- Includes the local workspace server and the Pi agent runtime
+- Credentials stored in OS encrypted storage
+
+**Android — Android application**
+- Android application
+- APK package · 529 KB
+- Version V1
+- Android 8.0+ · Android System WebView
+- Standalone chat through the Pi agent core
+- Optional passphrase-protected encrypted storage
+
+## FAQ
+
+### What is Goodstuff-Work?
+Goodstuff-Work is a local-first workspace for AI coding agents. It brings conversations, a Monaco code editor, interactive terminals, live previews and Git review together around your own projects on your own machine. Workspace data stays on your device.
+
+### Which AI agents can I use?
+The desktop app detects installed agent CLIs on your PATH — Codex, Claude Code, Gemini CLI, OpenCode and Pi — and lets you switch between them in the composer. Agent CLIs are installed and signed in separately, and behavior can vary with their versions.
+
+### Does Goodstuff-Work work on Windows?
+Yes. V1 ships as a 64-bit Windows desktop application with an EXE installer. The app includes the local workspace server and the Pi agent runtime. Git, and any external agent CLIs you want to use, install separately.
+
+### How do I install the Android APK?
+Download the APK on your Android device and open it, allowing installs from that source when prompted. The Android app requires Android 8.0 or newer with an up-to-date Android System WebView. It runs standalone chat through the Pi agent core — desktop project tools and local agent CLIs are not available on Android.
+
+### Do I need an AI provider account?
+Yes. Configure a provider and at least one model in Settings → Providers before chatting. On Windows, credentials are stored in your operating system's encrypted storage; on Android you can enable passphrase-protected encrypted storage to retain them on the device.
+
+### Can I customize the appearance?
+Goodstuff-Work ships with Midnight and Daylight themes, and you can create your own — set accent, background and text colors, pick a font and adjust the type size in Settings → Appearance.
+
+## Get started
+
+Your next workspace starts here. Download Goodstuff-Work V1 and put your agents, editor, terminal and previews in one window.
+
+- Download for Windows: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe
+- Download APK: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk
+
+Built by Goodstuff Designs — https://goodstuffdesigns.co.za/
+
+© 2026 Goodstuff Designs. All rights reserved. Local-first by design.

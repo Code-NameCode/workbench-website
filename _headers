@@ -1,0 +1,42 @@
+# Netlify — https://docs.netlify.com/routing/headers/
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+
+# Installers: force download, correct types, long cache (filename changes per release)
+/install/v1/Goodstuff-Work Setup 0.4.0.exe
+  Content-Type: application/vnd.microsoft.portable-executable
+  Content-Disposition: attachment; filename="Goodstuff-Work Setup 0.4.0.exe"
+  Cache-Control: public, max-age=31536000, immutable
+
+/install/v1/Goodstuff-Work Android 0.4.0.apk
+  Content-Type: application/vnd.android.package-archive
+  Cache-Control: public, max-age=31536000, immutable
+
+# Hashed-ish static assets
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/screenshots/*
+  Cache-Control: public, max-age=2592000
+
+/glowing-logo.svg
+  Cache-Control: public, max-age=2592000
+
+/og.jpg
+  Content-Type: image/jpeg
+  Cache-Control: public, max-age=86400
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/robots.txt
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600

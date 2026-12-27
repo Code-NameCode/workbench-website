@@ -1,0 +1,94 @@
+{
+  "name": "Goodstuff-Work",
+  "version": "0.4.0",
+  "release_label": "V1",
+  "description": "Local-first AI coding workspace for Windows and Android: AI agents, Monaco editor, terminal, live previews and Git review in one window.",
+  "url": "https://work.goodstuffdesigns.co.za/",
+  "publisher": {
+    "name": "Goodstuff Designs",
+    "url": "https://goodstuffdesigns.co.za/",
+    "country": "ZA"
+  },
+  "llms_txt": "https://work.goodstuffdesigns.co.za/llms.txt",
+  "llms_full_txt": "https://work.goodstuffdesigns.co.za/llms-full.txt",
+  "sitemap": "https://work.goodstuffdesigns.co.za/sitemap.xml",
+  "docs": {
+    "faq": "https://work.goodstuffdesigns.co.za/#faq",
+    "features": "https://work.goodstuffdesigns.co.za/#features",
+    "workspace": "https://work.goodstuffdesigns.co.za/#workspace",
+    "platforms": "https://work.goodstuffdesigns.co.za/#platforms"
+  },
+  "downloads": [
+    {
+      "platform": "windows",
+      "label": "Download for Windows",
+      "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe",
+      "filename": "Goodstuff-Work Setup 0.4.0.exe",
+      "format": "exe",
+      "mime": "application/vnd.microsoft.portable-executable",
+      "size_bytes": 197628249,
+      "size_human": "188 MB",
+      "requirements": "64-bit Windows",
+      "includes": "Local workspace server and Pi agent runtime"
+    },
+    {
+      "platform": "android",
+      "label": "Download APK",
+      "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk",
+      "filename": "Goodstuff-Work Android 0.4.0.apk",
+      "format": "apk",
+      "mime": "application/vnd.android.package-archive",
+      "size_bytes": 541815,
+      "size_human": "529 KB",
+      "requirements": "Android 8.0+ with up-to-date Android System WebView",
+      "includes": "Standalone chat through the Pi agent core"
+    }
+  ],
+  "supported_agents": ["Codex", "Claude Code", "Gemini CLI", "OpenCode", "Pi"],
+  "features": [
+    "AI agent integration (Codex, Claude Code, Gemini CLI, OpenCode, Pi) with plan and build modes",
+    "Integrated Monaco code editor with Git diff review against HEAD",
+    "Built-in interactive terminal (node-pty, xterm.js)",
+    "Project workspaces with sessions and conversations, stored locally",
+    "Live previews for artifacts, documents and websites at desktop, tablet and mobile widths",
+    "Custom appearance: Midnight, Daylight or personalized themes"
+  ],
+  "data_handling": {
+    "local_first": true,
+    "credentials": "OS encrypted storage on Windows; optional passphrase-encrypted storage on Android",
+    "account_required_for_app": false,
+    "ai_provider_required": true
+  },
+  "android_limitations": "Standalone chat only. Desktop project tools (editor, terminal, previews, Git review) and local agent CLIs are not available on Android.",
+  "faq": [
+    {
+      "q": "What is Goodstuff-Work?",
+      "a": "A local-first workspace for AI coding agents that brings conversations, a Monaco code editor, interactive terminals, live previews and Git review together around your own projects on your own machine."
+    },
+    {
+      "q": "Which AI agents can I use?",
+      "a": "The desktop app detects installed agent CLIs on your PATH — Codex, Claude Code, Gemini CLI, OpenCode and Pi — and lets you switch between them in the composer."
+    },
+    {
+      "q": "Does Goodstuff-Work work on Windows?",
+      "a": "Yes. V1 ships as a 64-bit Windows desktop application with an EXE installer that includes the local workspace server and the Pi agent runtime."
+    },
+    {
+      "q": "How do I install the Android APK?",
+      "a": "Download the APK on your Android device and open it, allowing installs from that source when prompted. Requires Android 8.0 or newer with an up-to-date Android System WebView."
+    },
+    {
+      "q": "Do I need an AI provider account?",
+      "a": "Yes. Configure a provider and at least one model in Settings → Providers before chatting."
+    },
+    {
+      "q": "Can I customize the appearance?",
+      "a": "Yes. Midnight and Daylight themes are built in, and you can create your own with custom colors, font and type size."
+    }
+  ],
+  "contact": {
+    "company": "https://goodstuffdesigns.co.za/"
+  },
+  "crawler_policy": "https://work.goodstuffdesigns.co.za/robots.txt",
+  "updated": "2026-12-27"
+}
