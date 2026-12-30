@@ -1,7 +1,7 @@
 {
   "name": "Goodstuff-Work",
-  "version": "0.4.0",
-  "release_label": "V1",
+  "version": "0.5.8",
+  "release_label": "V 0.5.8",
   "description": "Local-first AI coding workspace for Windows and Android: AI agents, Monaco editor, terminal, live previews and Git review in one window.",
   "url": "https://work.goodstuffdesigns.co.za/",
   "publisher": {
@@ -23,24 +23,24 @@
     {
       "platform": "windows",
       "label": "Download for Windows",
-      "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe",
-      "filename": "Goodstuff-Work Setup 0.4.0.exe",
+      "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.5.8.exe",
+      "filename": "Goodstuff-Work Setup 0.5.8.exe",
       "format": "exe",
       "mime": "application/vnd.microsoft.portable-executable",
-      "size_bytes": 197628249,
-      "size_human": "188 MB",
+      "size_bytes": 305015792,
+      "size_human": "291 MB",
       "requirements": "64-bit Windows",
       "includes": "Local workspace server and Pi agent runtime"
     },
     {
       "platform": "android",
       "label": "Download APK",
-      "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk",
-      "filename": "Goodstuff-Work Android 0.4.0.apk",
+      "url": "https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.5.8.apk",
+      "filename": "Goodstuff-Work Android 0.5.8.apk",
       "format": "apk",
       "mime": "application/vnd.android.package-archive",
-      "size_bytes": 541815,
-      "size_human": "529 KB",
+      "size_bytes": 780159,
+      "size_human": "762 KB",
       "requirements": "Android 8.0+ with up-to-date Android System WebView",
       "includes": "Standalone chat through the Pi agent core"
     }

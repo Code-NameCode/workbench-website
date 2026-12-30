@@ -13,8 +13,8 @@ Last updated: 2026-12-27
 
 | Platform | File | Size | Requirements | Link |
 | --- | --- | --- | --- | --- |
-| Windows | Goodstuff-Work Setup 0.4.0.exe (EXE installer) | 188 MB | 64-bit Windows | https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe |
-| Android | Goodstuff-Work Android 0.4.0.apk (APK package) | 529 KB | Android 8.0+ · Android System WebView | https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk |
+| Windows | Goodstuff-Work Setup 0.5.8.exe (EXE installer) | 291 MB | 64-bit Windows | https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.5.8.exe |
+| Android | Goodstuff-Work Android 0.5.8.apk (APK package) | 762 KB | Android 8.0+ · Android System WebView | https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.5.8.apk |
 
 Local-first — your workspace stays on your machine. No account is required for the app; you configure your own AI provider.
 
@@ -76,7 +76,7 @@ One window. Every tool. Conversations, files, code, terminals, previews and Git 
 
 **Windows — Desktop application**
 - Windows desktop application
-- EXE installer · 188 MB
+- EXE installer · 291 MB
 - Version V1
 - 64-bit Windows
 - Includes the local workspace server and the Pi agent runtime
@@ -84,7 +84,7 @@ One window. Every tool. Conversations, files, code, terminals, previews and Git 
 
 **Android — Android application**
 - Android application
-- APK package · 529 KB
+- APK package · 762 KB
 - Version V1
 - Android 8.0+ · Android System WebView
 - Standalone chat through the Pi agent core
@@ -114,8 +114,8 @@ Goodstuff-Work ships with Midnight and Daylight themes, and you can create your 
 
 Your next workspace starts here. Download Goodstuff-Work V1 and put your agents, editor, terminal and previews in one window.
 
-- Download for Windows: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.4.0.exe
-- Download APK: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.4.0.apk
+- Download for Windows: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Setup%200.5.8.exe
+- Download APK: https://work.goodstuffdesigns.co.za/install/v1/Goodstuff-Work%20Android%200.5.8.apk
 
 Built by Goodstuff Designs — https://goodstuffdesigns.co.za/
 

@@ -21,14 +21,14 @@
     {
       "name": "Download for Windows",
       "short_name": "Windows EXE",
-      "description": "Download the Goodstuff-Work V1 Windows installer",
-      "url": "/install/v1/Goodstuff-Work%20Setup%200.4.0.exe"
+      "description": "Download the Goodstuff-Work V 0.5.8 Windows installer",
+      "url": "/install/v1/Goodstuff-Work%20Setup%200.5.8.exe"
     },
     {
       "name": "Download APK",
       "short_name": "Android APK",
-      "description": "Download the Goodstuff-Work V1 Android package",
-      "url": "/install/v1/Goodstuff-Work%20Android%200.4.0.apk"
+      "description": "Download the Goodstuff-Work V 0.5.8 Android package",
+      "url": "/install/v1/Goodstuff-Work%20Android%200.5.8.apk"
     }
   ]
 }

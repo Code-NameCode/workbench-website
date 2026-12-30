@@ -14,15 +14,15 @@
       ]
     },
     {
-      "source": "/install/v1/Goodstuff-Work Setup 0.4.0.exe",
+      "source": "/install/v1/Goodstuff-Work Setup 0.5.8.exe",
       "headers": [
         { "key": "Content-Type", "value": "application/vnd.microsoft.portable-executable" },
-        { "key": "Content-Disposition", "value": "attachment; filename=\"Goodstuff-Work Setup 0.4.0.exe\"" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"Goodstuff-Work Setup 0.5.8.exe\"" },
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     },
     {
-      "source": "/install/v1/Goodstuff-Work Android 0.4.0.apk",
+      "source": "/install/v1/Goodstuff-Work Android 0.5.8.apk",
       "headers": [
         { "key": "Content-Type", "value": "application/vnd.android.package-archive" },
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
