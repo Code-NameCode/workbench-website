@@ -34,6 +34,60 @@
     if (e.key === 'Escape' && !menuPanel.hidden) setMenu(false)
   })
 
+  /* ---------------------------------------------- app documentation */
+  const docsSheet = $('#docs')
+  const docsFrame = $('[data-docs-frame]')
+  const docsLinks = $$('[data-docs-open]')
+  let docsOpener = null
+
+  const setDocs = (open) => {
+    if (!docsSheet) return
+    const wasOpen = !docsSheet.hidden
+    docsSheet.hidden = !open
+    document.body.classList.toggle('docs-open', open)
+    docsLinks.forEach((link) => {
+      if (open) link.setAttribute('aria-current', 'true')
+      else link.removeAttribute('aria-current')
+    })
+    if (open) {
+      $$('[data-spy][aria-current]').forEach((link) => link.removeAttribute('aria-current'))
+      if (!docsFrame.getAttribute('src')) docsFrame.src = '/docs/app.html'
+      const closeBtn = $('.docs-sheet__close', docsSheet)
+      if (closeBtn && document.activeElement !== closeBtn) closeBtn.focus()
+    } else if (wasOpen && docsOpener) {
+      docsOpener.focus()
+      docsOpener = null
+    }
+  }
+
+  const closeDocs = () => {
+    setDocs(false)
+    if (location.hash === '#docs') {
+      history.replaceState(null, '', location.pathname + location.search)
+    }
+  }
+
+  docsLinks.forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault()
+      docsOpener = link
+      setDocs(true)
+      if (location.hash !== '#docs') history.pushState({ docs: true }, '', '#docs')
+    })
+  })
+
+  $$('[data-docs-close]').forEach((el) => el.addEventListener('click', closeDocs))
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && docsSheet && !docsSheet.hidden) {
+      e.preventDefault()
+      closeDocs()
+    }
+  })
+
+  window.addEventListener('hashchange', () => setDocs(location.hash === '#docs'))
+  if (location.hash === '#docs') setDocs(true)
+
   /* -------------------------------------------------------- scroll-spy */
   const spyLinks = $$('[data-spy]')
   if (spyLinks.length > 0) {

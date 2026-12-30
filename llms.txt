@@ -45,6 +45,7 @@ Android: open the APK on the device and allow installs from that source when pro
 - [Workspace](https://work.goodstuffdesigns.co.za/#workspace): annotated screenshot of the unified layout
 - [Platforms](https://work.goodstuffdesigns.co.za/#platforms): Windows and Android download cards
 - [FAQ](https://work.goodstuffdesigns.co.za/#faq): six common questions
+- [Docs](https://work.goodstuffdesigns.co.za/#docs): app documentation, opened on the page
 - [Full page text](https://work.goodstuffdesigns.co.za/llms-full.txt): complete page content as Markdown
 - [Machine-readable manifest](https://work.goodstuffdesigns.co.za/agents.json): product, downloads, FAQ in JSON
 

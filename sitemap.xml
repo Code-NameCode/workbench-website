@@ -38,4 +38,9 @@
       <image:title>Goodstuff-Work in the Daylight theme</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://work.goodstuffdesigns.co.za/docs/app</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
